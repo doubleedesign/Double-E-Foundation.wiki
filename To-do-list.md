@@ -6,5 +6,3 @@
 * Fix the third-level menus in the top bar
 * Add default comment styling
 * Test and improve default WooCommerce styling
-* Learn and implement Foundation 7
-* Update to TippyJS version 3
