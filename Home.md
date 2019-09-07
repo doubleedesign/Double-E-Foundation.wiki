@@ -19,5 +19,3 @@ I use [Prepros](https://www.prepros.io) to compile and minify SASS and JavaScrip
 11. Update loading icon and preloader background colour in header.php ([loading.io](http://loading.io) is a great place to find and customise loading icons)
 11. Install and activate theme
 12. Theme away!
-
-(This section is a work in progress)
